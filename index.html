@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nethaniel Farah</title>
+<meta name="description" content="Nethaniel Farah, Computer Science student at HIT. Full stack and AI developer looking for a student position.">
+<meta property="og:title" content="Nethaniel Farah">
+<meta property="og:description" content="Computer Science student at HIT who turns ideas into live products.">
+<meta property="og:image" content="assets/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315202E'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23EDF0F3'%3ENF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fog:#EDF0F3; --paper:#F7F8FA; --ink:#15202E; --slate:#5A6676; --line:#D3D9E0;
+  --cobalt:#2D55D9; --cobalt-ink:#1E3FAE; --console:#121A26; --console-line:#26324A; --pass:#46C08F; --dim:#7F8BA0;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Hanken Grotesk",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--fog);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--cobalt)}
+a:hover{color:var(--cobalt-ink)}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+
+/* top bar */
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.mark{font-family:var(--display);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.top nav{display:flex;gap:26px}
+.top nav a{color:var(--slate);text-decoration:none;font-weight:500;font-size:15px}
+.top nav a:hover{color:var(--ink)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:56px 0 88px}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(52px,7.6vw,96px);line-height:.92;letter-spacing:-.035em;margin:0 0 26px}
+.hero h1 span{display:block}
+.lede{font-size:20px;line-height:1.5;color:var(--ink);max-width:30ch;margin:0 0 14px}
+.sub{color:var(--slate);max-width:44ch;margin:0 0 32px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:transparent;transition:background .15s,color .15s}
+.btn:hover{background:var(--ink);color:var(--fog)}
+.btn.primary{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.btn.primary:hover{background:var(--cobalt-ink);border-color:var(--cobalt-ink);color:#fff}
+.btn svg{width:17px;height:17px}
+
+/* the console */
+.console{background:var(--console);border-radius:14px;box-shadow:0 30px 60px -28px rgba(21,32,46,.55);overflow:hidden;font-family:var(--mono);font-size:13.5px;line-height:1.75;color:#C9D3E3}
+.console .bar{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid var(--console-line)}
+.console .bar i{width:11px;height:11px;border-radius:50%;background:#33405A}
+.console .bar b{margin-left:10px;font-weight:400;color:var(--dim);font-size:12.5px}
+.console pre{margin:0;padding:18px 20px 22px;min-height:316px;white-space:pre-wrap;font:inherit}
+.console .p{color:var(--dim)}
+.console .ok{color:var(--pass)}
+.console .hl{color:#fff}
+.console .cur{display:inline-block;width:8px;height:16px;background:#C9D3E3;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* sections */
+section{padding:84px 0;border-top:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:260px 1fr;gap:40px;margin-bottom:40px}
+.sec-head h2{font-family:var(--display);font-weight:700;font-size:34px;line-height:1.05;letter-spacing:-.02em;margin:0}
+.sec-head p{margin:4px 0 0;color:var(--slate);max-width:56ch}
+
+/* featured project */
+.feature{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:start}
+.shot{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0b0b0b;box-shadow:0 24px 50px -30px rgba(21,32,46,.5)}
+.shot img{display:block;width:100%;height:auto}
+.feature h3{font-family:var(--display);font-weight:700;font-size:30px;letter-spacing:-.015em;margin:0 0 12px}
+.feature p{margin:0 0 16px}
+.feature ul{margin:0 0 22px;padding-left:18px;color:var(--ink)}
+.feature li{margin:4px 0}
+.feature .stack{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.feature .stack li{font-size:14px;font-weight:500;padding:5px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);margin:0}
+.links{display:flex;gap:20px;font-weight:600}
+
+/* client work */
+.clients{display:grid;gap:0;border-top:1px solid var(--line)}
+.client{display:grid;grid-template-columns:260px 1fr auto;gap:40px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.client h3{font-family:var(--display);font-weight:700;font-size:21px;margin:0}
+.client p{margin:0;color:var(--slate)}
+.client a{font-weight:600;white-space:nowrap}
+
+/* next project */
+.next{display:grid;grid-template-columns:1fr 1.25fr;gap:44px;align-items:center}
+.next h3{font-family:var(--display);font-weight:700;font-size:30px;letter-spacing:-.015em;margin:0 0 12px}
+.next p{margin:0 0 12px;color:var(--slate)}
+.video{aspect-ratio:16/9;border-radius:12px;border:1.5px dashed #AEB8C5;background:repeating-linear-gradient(-45deg,var(--paper) 0 14px,#EEF1F5 14px 28px);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--slate);padding:24px}
+.video span{display:block;font-family:var(--display);font-weight:700;color:var(--ink);font-size:20px;margin-bottom:4px}
+.video video,.video iframe{width:100%;height:100%;border:0;border-radius:10px}
+
+/* path (a real sequence, so it gets a timeline) */
+.path{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:6px}
+.path li{position:relative;padding:0 0 30px 30px}
+.path li:last-child{padding-bottom:0}
+.path li:before{content:"";position:absolute;left:-8px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--fog);border:2px solid var(--ink)}
+.path li.now:before{background:var(--cobalt);border-color:var(--cobalt)}
+.path .when{color:var(--slate);font-size:15px}
+.path h3{font-family:var(--display);font-weight:700;font-size:21px;margin:2px 0 4px}
+.path p{margin:0;max-width:62ch}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.skills h3{font-family:var(--display);font-weight:700;font-size:19px;margin:0 0 8px}
+.skills p{margin:0;color:var(--ink)}
+
+/* contact */
+.contact{background:var(--ink);color:var(--fog);border-top:0}
+.contact .sec-head h2{color:#fff}
+.contact .sec-head p{color:#AEB8C5}
+.cgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid #2C3A4E}
+.cgrid a{display:block;padding:22px 20px 24px 0;color:#fff;text-decoration:none;border-bottom:1px solid #2C3A4E}
+.cgrid a small{display:block;color:#8F9BAE;font-size:14px;margin-bottom:4px}
+.cgrid a strong{font-weight:600;font-size:17px;word-break:break-word}
+.cgrid a:hover strong{color:#9DB4FF}
+footer{background:var(--ink);color:#8F9BAE;font-size:14px;padding:28px 0 40px}
+
+@media (max-width:900px){
+  .hero,.feature,.next{grid-template-columns:1fr;gap:36px}
+  .sec-head{grid-template-columns:1fr;gap:10px}
+  .client{grid-template-columns:1fr;gap:6px}
+  .skills{grid-template-columns:1fr 1fr}
+  .cgrid{grid-template-columns:1fr 1fr}
+  .top nav{display:none}
+}
+@media (max-width:560px){
+  .wrap{padding:0 18px}
+  .skills,.cgrid{grid-template-columns:1fr}
+  .console pre{min-height:280px;font-size:12.5px}
+  section{padding:64px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.console .cur{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="#">NF</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a><a href="#path">Path</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1><span>Nethaniel</span><span>Farah</span></h1>
+      <p class="lede">Computer Science student who turns ideas into live products.</p>
+      <p class="sub">Second year at HIT, freelance developer, and looking for a student position in development, QA or automation.</p>
+      <div class="actions">
+        <a class="btn primary" href="assets/Nethaniel_Farah_CV.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>Download CV</a>
+        <a class="btn" href="https://github.com/farahnethaniel-hub" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:Farah.nethaniel@gmail.com">Email me</a>
+      </div>
+    </div>
+    <div class="console" aria-label="Test run of AI Analyzer Hub">
+      <div class="bar"><i></i><i></i><i></i><b>ai-analyzer-hub</b></div>
+      <pre id="log"></pre>
+    </div>
+  </div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Work</h2>
+      <p>Things I designed, built and deployed myself.</p>
+    </div>
+
+    <div class="feature">
+      <a class="shot" href="https://ai-analyzer-hub.vercel.app" target="_blank" rel="noopener" aria-label="Open AI Analyzer Hub">
+        <img src="assets/ai-analyzer-hub.jpg" alt="AI Analyzer Hub home page with three tools: CV Analyzer, Repo Analyzer and Instagram Analyzer" width="1568" height="772">
+      </a>
+      <div>
+        <h3>AI Analyzer Hub</h3>
+        <p>A live web app with three AI tools that each return a scored, structured report.</p>
+        <ul>
+          <li>Matches a CV against a job description</li>
+          <li>Reviews a GitHub repository's code</li>
+          <li>Audits a business Instagram profile</li>
+          <li>Automated API tests in Python that run in CI on every update</li>
+        </ul>
+        <ul class="stack" aria-label="Built with">
+          <li>Next.js</li><li>React</li><li>TypeScript</li><li>Google Gemini</li><li>Pytest</li><li>GitHub Actions</li>
+        </ul>
+        <div class="links">
+          <a href="https://ai-analyzer-hub.vercel.app" target="_blank" rel="noopener">Open the app</a>
+          <a href="https://github.com/farahnethaniel-hub/ai-analyzer-hub" target="_blank" rel="noopener">Source code</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="clients-block" style="margin-top:72px" hidden>
+      <div class="sec-head" style="margin-bottom:20px">
+        <h2 style="font-size:26px">Client websites</h2>
+        <p>Responsive Hebrew websites I built for small businesses, from the first call to launch.</p>
+      </div>
+      <div class="clients" id="clients"></div>
+    </div>
+  </div>
+</section>
+
+<section id="next">
+  <div class="wrap next">
+    <div>
+      <h3>What I'm building next</h3>
+      <p>A new project is in progress. When it's ready, a short video will be here where I walk through how I built it and the decisions behind it.</p>
+    </div>
+    <div class="video" id="video">
+      <div><span>Video coming soon</span>Walkthrough of my next project</div>
+    </div>
+  </div>
+</section>
+
+<section id="path">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Path</h2>
+      <p>Where I've been learning and working, newest first.</p>
+    </div>
+    <ol class="path">
+      <li class="now"><div class="when">Oct 2026 – now</div><h3>Freelance developer</h3><p>Websites and video editing for small businesses. I handle the whole project: requirements, build, delivery and changes.</p></li>
+      <li class="now"><div class="when">In progress</div><h3>Full Stack Development program, HIT</h3><p>Enrichment course alongside the degree: databases and cloud, testing and CI/CD, Linux, Docker, authentication and production deployment.</p></li>
+      <li class="now"><div class="when">2025 – 2028 (expected)</div><h3>B.Sc. Computer Science, Holon Institute of Technology</h3><p>Second year, GPA 80. Data structures and algorithms, OOP in C++ and Java, operating systems, computer architecture, data science with Python.</p></li>
+      <li><div class="when">2023</div><h3>Computer Science major, high school</h3><p>10 study units, including an AI research project comparing machine-learning approaches.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Skills</h2>
+      <p>What I use day to day, and what the degree gave me underneath.</p>
+    </div>
+    <div class="skills">
+      <div><h3>Web</h3><p>React, Next.js, Node.js, TypeScript, JavaScript, HTML and CSS, deployment on Vercel</p></div>
+      <div><h3>AI and automation</h3><p>LLM APIs (Google Gemini), AI chatbots, Python automation, AI coding tools</p></div>
+      <div><h3>Testing and tools</h3><p>Pytest, GitHub Actions, Git and GitHub, Linux, Bash, Docker</p></div>
+      <div><h3>Languages</h3><p>Python, TypeScript, Java, C, C++, C#</p></div>
+      <div><h3>Foundations</h3><p>Data structures and algorithms, OOP, operating systems, memory management in C</p></div>
+      <div><h3>Spoken</h3><p>Hebrew (native), English (fluent)</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Let's talk</h2>
+      <p>Hiring a student, or know someone who is? I'd be glad to hear from you.</p>
+    </div>
+    <div class="cgrid">
+      <a href="mailto:Farah.nethaniel@gmail.com"><small>Email</small><strong>Farah.nethaniel@gmail.com</strong></a>
+      <a href="tel:+972548267330"><small>Phone</small><strong>054-826-7330</strong></a>
+      <a href="https://www.linkedin.com/in/nethaniel-farah" target="_blank" rel="noopener"><small>LinkedIn</small><strong>nethaniel-farah</strong></a>
+      <a href="https://github.com/farahnethaniel-hub" target="_blank" rel="noopener"><small>GitHub</small><strong>farahnethaniel-hub</strong></a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">Built and deployed by Nethaniel Farah, 2026.</div></footer>
+
+<script>
+/* Client websites: add real projects here once the clients agree to be shown.
+   { name: "Villa name", what: "One line about the site", url: "https://..." } */
+const CLIENTS = [];
+if (CLIENTS.length) {
+  const box = document.getElementById('clients');
+  CLIENTS.forEach(c => {
+    const row = document.createElement('div'); row.className = 'client';
+    row.innerHTML = '<h3></h3><p></p><a target="_blank" rel="noopener">Visit site</a>';
+    row.querySelector('h3').textContent = c.name;
+    row.querySelector('p').textContent = c.what;
+    row.querySelector('a').href = c.url;
+    box.appendChild(row);
+  });
+  document.getElementById('clients-block').hidden = false;
+}
+
+/* Hero console: replays a real test run of AI Analyzer Hub once, on load. */
+const LINES = [
+  ['<span class="p">$</span> <span class="hl">pytest tests/</span>', 500],
+  ['collected 34 items', 350],
+  ['', 120],
+  ['test_pages.py <span class="ok">......</span>', 260],
+  ['test_api_auth.py <span class="ok">.........</span>', 260],
+  ['test_api_validation.py <span class="p">sssssssssssssssss</span>', 260],
+  ['test_api_live.py <span class="p">ss</span>', 260],
+  ['', 120],
+  ['<span class="ok">15 passed</span>, 19 skipped', 650],
+  ['', 120],
+  ['<span class="p">$</span> <span class="hl">whoami</span>', 450],
+  ['Nethaniel Farah, CS student @ HIT', 250],
+  ['status: <span class="ok">open to a student role</span>', 0],
+];
+const log = document.getElementById('log');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (reduce) {
+  log.innerHTML = LINES.map(l => l[0]).join('\n') + '\n<span class="cur"></span>';
+} else {
+  let i = 0, html = '';
+  (function next(){
+    if (i >= LINES.length) { log.innerHTML = html + '<span class="cur"></span>'; return; }
+    html += LINES[i][0] + '\n';
+    log.innerHTML = html + '<span class="cur"></span>';
+    setTimeout(next, LINES[i++][1]);
+  })();
+}
+</script>
+</body>
+</html>
